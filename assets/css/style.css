@@ -79,6 +79,7 @@ th[aria-sort="ascending"] .sortb__i,th[aria-sort="descending"] .sortb__i{color:v
 .coe{border-top:1px solid var(--line);padding:32px 0 44px;background:var(--panel)}
 .coes{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:18px}
 .coes li{background:var(--white);padding:16px 18px}
+.coes li:last-child{grid-column:1/-1}
 .coes__n{font-family:var(--ff-lat);font-size:11px;color:var(--orange);font-variant-numeric:tabular-nums}
 .coes strong{display:block;margin-top:4px;color:var(--navy);font-size:15.5px}
 .coes p{margin-top:5px;color:var(--muted);font-size:14px}
